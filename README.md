@@ -1,0 +1,1 @@
+This is my data dashboard project in which I analyzed 52 years of super bowl data. From this data I found trends and then visualized these trends into 6 graphs. I also explained the lone outlier in the graphs through additional research on the topic. This was done in excel****
